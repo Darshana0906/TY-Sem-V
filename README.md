@@ -1,6 +1,6 @@
 ## TY Sem V
 
-This Repo contains all the ppt and study material for Sem V
+This Repo contains all the ppts and study material for Sem V
 
 Hope you find this helpful!
 
